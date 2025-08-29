@@ -2,3 +2,5 @@
 # Virtual Environment
 venv/
 .venv/
+config.bat
+node_modules
